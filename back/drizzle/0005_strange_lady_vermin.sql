@@ -1,0 +1,1 @@
+ALTER TABLE `device_sensor_data` MODIFY COLUMN `date` datetime NOT NULL DEFAULT now();

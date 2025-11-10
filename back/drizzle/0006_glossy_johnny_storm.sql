@@ -1,0 +1,2 @@
+ALTER TABLE `data_types` MODIFY COLUMN `type` enum('TEMPERATURE','GROUND_HUMIDITY','LUMINOSITY','WATER_LEVEL') NOT NULL;--> statement-breakpoint
+ALTER TABLE `data_types` MODIFY COLUMN `value_type` enum('PERCENT','LUX','CELSIUS') NOT NULL;

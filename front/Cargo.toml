@@ -1,0 +1,39 @@
+[package]
+name = "plantrakt-front"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "main"
+path = "src/app.rs"
+
+[dependencies]
+sycamore = "0.9.0-beta.2"
+sycamore-router = "0.9.0-beta.2"
+charts-rs = "0.3.5"
+log = "0.4.6"
+wasm-logger = "0.2.0"
+wasm-bindgen-futures = "0.4.42"
+reqwest-wasm = { version = "0.11.16", features = ["json"] }
+console_error_panic_hook = "0.1.7"
+web-sys = "0.3.69"
+serde = { version = "1.0.199", features = ["derive"] }
+serde_json = "1.0.116"
+chrono = { version = "0.4.38", features = ["serde"] }
+
+[build]
+rustflags = ["-Z", "threads=8"]
+
+[profile.dev]
+codegen-units = 256
+incremental = true
+split-debuginfo = "unpacked"
+
+[profile.dev.build-override]
+opt-level = 1
+
+[profile.release]
+panic = 'abort'
+codegen-units = 1
+opt-level = 'z'
+lto = true

@@ -1,0 +1,30 @@
+# Compiled output
+/out/
+
+# Rust files
+/target/
+Cargo.lock
+
+# Operating system files
+.DS_Store
+
+# Environment variable files
+.env
+.env.local
+.env.*.local
+
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE (VSCode)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json

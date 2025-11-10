@@ -1,0 +1,5 @@
+{
+  "driver": "mysql2",
+  "schema": "./src/root/database/schema.ts",
+  "out": "./drizzle/"
+}

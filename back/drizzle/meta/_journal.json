@@ -1,0 +1,55 @@
+{
+  "version": "5",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1714315010533,
+      "tag": "0000_jazzy_galactus",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1714550567853,
+      "tag": "0001_chemical_magdalene",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1714558737964,
+      "tag": "0002_absurd_betty_brant",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1714575325923,
+      "tag": "0003_petite_rogue",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1714597002417,
+      "tag": "0004_silly_black_cat",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1714832224539,
+      "tag": "0005_strange_lady_vermin",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1714843771385,
+      "tag": "0006_glossy_johnny_storm",
+      "breakpoints": true
+    }
+  ]
+}

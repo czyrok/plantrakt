@@ -1,0 +1,16 @@
+trunk-version = "*"
+
+[build]
+target = "./index.html"
+release = false
+dist = "./out/"
+
+[watch]
+watch = ['./src/']
+
+[serve]
+port = 8000
+
+[[proxy]]
+rewrite = "/api/"
+backend = "http://localhost:3000/"
